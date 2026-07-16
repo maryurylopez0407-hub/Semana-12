@@ -1,0 +1,8 @@
+Durante este curso aprendí que la tecnología ayuda a mejorar la participación ciudadana.
+También comprendí cómo crear sistemas que permitan registrar peticiones y apoyos.
+Aprendí la importancia de organizar la información en bases de datos.
+Entendí cómo funciona el flujo de un sistema desde que un usuario crea una petición.
+Además, conocí la utilidad de las automatizaciones para enviar notificaciones.
+Aprendí que es importante proteger los datos personales de los usuarios.
+Este curso fortaleció mis conocimientos sobre desarrollo de software y trabajo comunitario.
+Ahora puedo aplicar estos conocimientos para crear soluciones útiles y seguras para la comunidad.

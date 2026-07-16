@@ -1,0 +1,5 @@
+Evento: Un ciudadano apoya una petición.
+
+Mensaje: Se ha recibido un nuevo apoyo para la petición.
+
+información que no debe enviarse: datos personales, correos electrónicos, contraseñas o información confidencial.

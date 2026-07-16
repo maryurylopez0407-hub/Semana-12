@@ -1,0 +1,19 @@
+Entidad: Usuario
+Sirve paa identificar y gestionar a las personas dentro de la plataforma,
+permitiendo saber quién aporta un apoyo.
+
+- id: Identificador único del usuario.
+- nombre: Nombre completo de la persona
+- correo: Para contacto y acceso.
+- fecha: Día en que se creó la cuenta
+
+
+Entidad: Petición
+Sirve para que los usuarios soliciten formalmente ayuda,
+recursos o la creación de una nueva causa dentro del sistema.
+
+- id: Identificador único de la solicitud.
+- usuario_id: Clave que conecta la petición con el usuario que la creó.
+- titulo: Asunto o nombre corto de la solicitud.
+- descripcion: Detalle explícito de lo que se necesita.
+- fecha: Día de creación de la petición.

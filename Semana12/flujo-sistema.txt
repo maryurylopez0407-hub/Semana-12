@@ -1,0 +1,7 @@
+1. El ciudadano ingresa al sistema e inicia sesión.
+Se selecciona la opción crear petición.
+Se diligencia el formulario con el título y la descripción de la petición.
+El sistema guarda la petición en la base de datos y la publica.
+Otros ciudadanos pueden ver la peticón y apoyarla.
+El sistema registra y cuenta los apoyos recibidos.
+Cuando sea necesario, el sistema genera un documento PDF con la información de la petición. 
